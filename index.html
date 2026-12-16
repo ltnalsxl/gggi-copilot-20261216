@@ -5,96 +5,1246 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="googlebot" content="noindex, nofollow">
-  <meta name="description" content="Practice files, copy-ready prompts and demo videos for the GGGI Microsoft 365 Copilot hands-on session. Fictional training material.">
-  <title>GGGI | Microsoft 365 Copilot hands-on session</title>
+  <meta name="theme-color" content="#0f6cbd">
+  <meta name="description" content="Practice files, copy-ready prompts, and Agent Builder kit for the GGGI Microsoft 365 Copilot hands-on session.">
+  <meta property="og:title" content="GGGI Microsoft 365 Copilot hands-on session">
+  <meta property="og:description" content="Practice files, copy-ready prompts by app, and the Travel Policy Helper agent kit.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <title>GGGI Microsoft 365 Copilot hands-on session</title>
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="site-title" href="#top">GGGI | Copilot session</a>
-      <nav aria-label="Session sections"><a href="#start">Before you start</a><a href="#files">Practice files</a><a href="#prompts">Prompts</a><a href="#agent">Build an agent</a><a href="#videos" id="videos-nav" hidden>Videos</a><a href="#help">Help</a><a href="#links">Docs</a></nav>
+      <a class="brand" href="#top">
+        <img src="assets/icons/copilot.png" alt="" width="30" height="30">
+        <span class="brand-text">
+          <span class="brand-name">GGGI Copilot Workshop</span>
+          <span class="brand-sub">Microsoft 365 Copilot hands-on</span>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Session sections">
+        <a href="#start">Setup</a>
+        <a href="#files">Practice files</a>
+        <a href="#prompts">Prompts</a>
+        <a href="#agent">Build an agent</a>
+        <a href="#videos" id="videos-nav" hidden>Videos</a>
+        <a href="#help">Troubleshooting</a>
+        <a href="#links">Docs</a>
+      </nav>
+      <a class="topbar-cta" href="https://m365.cloud.microsoft/chat" target="_blank" rel="noopener noreferrer">
+        <span>Open Copilot</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6.5 3.5H12.5V9.5M12.2 3.8 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
     </div>
   </header>
+
   <main id="main">
     <section id="top" class="hero">
       <div class="container">
-        <p class="eyebrow">GGGI  |  Seoul Office  |  Wednesday, 16 December 2026, 14:00-16:00</p>
-        <h1>Microsoft 365 Copilot hands-on session</h1>
-        <p class="intro">Practice files, copy-ready prompts and demo videos from today's session.</p>
-        <p class="presenter">Sumin Lee, Cloud Solution Architect, Microsoft</p>
-        <aside class="notice" aria-label="Training material notice">All budget figures, policies and templates here are fictional training material. They are not actual GGGI data or policy.</aside>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-meta">
+              <span class="meta-pill">GGGI Seoul Office</span>
+              <span class="meta-date">Wednesday, 16 December 2026</span>
+            </div>
+            <h1>Microsoft 365 Copilot hands-on session</h1>
+            <p class="hero-lead">Download the fictional training files, copy live prompts across Outlook, Excel, Word, and PowerPoint, and build the Travel Policy Helper agent step by step.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#files">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v7.5m0 0-3-3m3 3 3-3M2.5 12.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Download practice files</span>
+              </a>
+              <a class="btn btn-secondary" href="#prompts">Browse prompts</a>
+            </div>
+            <div class="presenter-row">
+              <img src="assets/icons/microsoft.png" alt="Microsoft" width="94" height="20">
+              <span>Sumin Lee, Cloud Solution Architect</span>
+            </div>
+            <aside class="hero-notice" aria-label="Training material notice">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M8 7v4M8 4.8v.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span>All budget figures, project notes, policies, and templates on this page are fictional training material. They are not actual GGGI data or policy.</span>
+            </aside>
+          </div>
+
+          <div class="journey-card" aria-label="Workshop flow overview">
+            <div class="journey-head">
+              <h2>Today's hands-on flow</h2>
+              <span class="journey-badge">2 kits, 11 files</span>
+            </div>
+            <ul class="journey-list">
+              <li>
+                <a class="journey-item" href="#prompts" data-jump-app="chat">
+                  <span class="icon-tile tile-copilot">
+                    <img src="assets/icons/copilot.png" alt="" width="24" height="24">
+                  </span>
+                  <span class="journey-body">
+                    <strong>Copilot Chat and Work IQ</strong>
+                    <span>Sort notes by evidence and test vague vs. clear prompts</span>
+                  </span>
+                  <svg class="journey-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="journey-item" href="#prompts" data-jump-app="excel">
+                  <span class="icon-tile tile-excel">
+                    <img src="assets/icons/excel.png" alt="" width="24" height="24">
+                  </span>
+                  <span class="journey-body">
+                    <strong>Excel budget dashboard</strong>
+                    <span>Build KPI totals, summary table, and chart on a new sheet</span>
+                  </span>
+                  <svg class="journey-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="journey-item" href="#prompts" data-jump-app="word">
+                  <span class="icon-tile-pair tile-word">
+                    <img src="assets/icons/word.png" alt="" width="19" height="19">
+                    <img src="assets/icons/powerpoint.png" alt="" width="19" height="19">
+                  </span>
+                  <span class="journey-body">
+                    <strong>Word draft to PowerPoint briefing</strong>
+                    <span>Fill the donor update template and generate 5 slides</span>
+                  </span>
+                  <svg class="journey-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="journey-item" href="#agent">
+                  <span class="icon-tile tile-agent">
+                    <img src="assets/icons/sharepoint.png" alt="" width="24" height="24">
+                  </span>
+                  <span class="journey-body">
+                    <strong>Travel Policy Helper agent</strong>
+                    <span>Configure, ground on 3 policy files, and test in Agent Builder</span>
+                  </span>
+                  <svg class="journey-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
-    <section id="start" class="band">
-      <div class="container"><h2>Before you start</h2><ol class="steps"><li>Download the practice files below.</li><li>Upload files 01 to 05 to your OneDrive My files. Copilot reads files in OneDrive or SharePoint, not files that are only on your laptop.</li><li>Open Copilot at <a href="https://m365.cloud.microsoft/chat">m365.cloud.microsoft</a> and sign in with your GGGI account.</li></ol></div>
-    </section>
-    <section id="files">
+
+    <section id="start" class="section section-subtle">
       <div class="container">
-        <h2>Practice files</h2>
-        <div class="two-column file-grid"><article class="card file-card"><div class="card-heading"><h3>Budget report hands-on</h3><a class="button primary" href="files/GGGI_Budget_Report_practice_files.zip" download aria-label="Download all Budget report hands-on files">Download all</a></div><ul class="file-list"><li class="file-row"><div class="file-info"><p class="file-name">00_Budget_Report_Practice_Guide.docx</p><p class="file-purpose">Step-by-step guide with every prompt and what to check</p><p class="file-meta"><span class="badge">DOCX</span> 44.1 KB</p></div><a class="button secondary" href="files/budget-report/00_Budget_Report_Practice_Guide.docx" download aria-label="Download 00_Budget_Report_Practice_Guide.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">01_Program_Budget_TRAINING.xlsx</p><p class="file-purpose">6 raw budget rows (RawData), a checked Analysis sheet and a ReadMe</p><p class="file-meta"><span class="badge">XLSX</span> 18.6 KB</p></div><a class="button secondary" href="files/budget-report/01_Program_Budget_TRAINING.xlsx" download aria-label="Download 01_Program_Budget_TRAINING.xlsx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">02_Project_Update_Notes_TRAINING.docx</p><p class="file-purpose">Project update notes M01 to M06, confirmed and unconfirmed</p><p class="file-meta"><span class="badge">DOCX</span> 36.5 KB</p></div><a class="button secondary" href="files/budget-report/02_Project_Update_Notes_TRAINING.docx" download aria-label="Download 02_Project_Update_Notes_TRAINING.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">03_Budget_Update_Template_TRAINING.docx</p><p class="file-purpose">Donor budget update template with [Input] fields</p><p class="file-meta"><span class="badge">DOCX</span> 36.5 KB</p></div><a class="button secondary" href="files/budget-report/03_Budget_Update_Template_TRAINING.docx" download aria-label="Download 03_Budget_Update_Template_TRAINING.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">04_Budget_Update_Draft_TRAINING.docx</p><p class="file-purpose">Completed Word draft, use it to catch up</p><p class="file-meta"><span class="badge">DOCX</span> 28.4 KB</p></div><a class="button secondary" href="files/budget-report/04_Budget_Update_Draft_TRAINING.docx" download aria-label="Download 04_Budget_Update_Draft_TRAINING.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">05_Donor_Briefing_TRAINING.pptx</p><p class="file-purpose">Completed 5-slide donor briefing example</p><p class="file-meta"><span class="badge">PPTX</span> 50.5 KB</p></div><a class="button secondary" href="files/budget-report/05_Donor_Briefing_TRAINING.pptx" download aria-label="Download 05_Donor_Briefing_TRAINING.pptx">Download</a></li></ul></article><article class="card file-card"><div class="card-heading"><h3>Travel Policy Helper agent</h3><a class="button primary" href="files/GGGI_Travel_Policy_Helper_files.zip" download aria-label="Download all Travel Policy Helper agent files">Download all</a></div><ul class="file-list"><li class="file-row"><div class="file-info"><p class="file-name">1_Travel_and_Mission_Policy_TRAINING.docx</p><p class="file-purpose">Knowledge file 1 of 3: policy articles 1-14 and annexes 1-2</p><p class="file-meta"><span class="badge">DOCX</span> 40.9 KB</p></div><a class="button secondary" href="files/travel-policy-helper/1_Travel_and_Mission_Policy_TRAINING.docx" download aria-label="Download 1_Travel_and_Mission_Policy_TRAINING.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">2_Travel_FAQ_TRAINING.docx</p><p class="file-purpose">Knowledge file 2 of 3: staff FAQ</p><p class="file-meta"><span class="badge">DOCX</span> 41.5 KB</p></div><a class="button secondary" href="files/travel-policy-helper/2_Travel_FAQ_TRAINING.docx" download aria-label="Download 2_Travel_FAQ_TRAINING.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">3_Travel_Request_Form_TRAINING.docx</p><p class="file-purpose">Knowledge file 3 of 3: Form A travel request and Form B expense claim</p><p class="file-meta"><span class="badge">DOCX</span> 41.1 KB</p></div><a class="button secondary" href="files/travel-policy-helper/3_Travel_Request_Form_TRAINING.docx" download aria-label="Download 3_Travel_Request_Form_TRAINING.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">4_Travel_Policy_Helper_Practice_Guide.docx</p><p class="file-purpose">Step-by-step guide to build the agent yourself</p><p class="file-meta"><span class="badge">DOCX</span> 49.0 KB</p></div><a class="button secondary" href="files/travel-policy-helper/4_Travel_Policy_Helper_Practice_Guide.docx" download aria-label="Download 4_Travel_Policy_Helper_Practice_Guide.docx">Download</a></li><li class="file-row"><div class="file-info"><p class="file-name">5_Travel_Policy_Helper_Test_Questions.docx</p><p class="file-purpose">17 test questions with pass criteria</p><p class="file-meta"><span class="badge">DOCX</span> 41.8 KB</p></div><a class="button secondary" href="files/travel-policy-helper/5_Travel_Policy_Helper_Test_Questions.docx" download aria-label="Download 5_Travel_Policy_Helper_Test_Questions.docx">Download</a></li></ul></article></div>
-        <article class="card slides-card" id="slides-card" hidden>
-          <div><h3>Session slides (PDF)</h3><p>The slides from today's session.</p></div>
-          <a class="button primary" id="slides-download" href="files/GGGI_Microsoft_365_Copilot_Session_20261216.pdf" download>Download PDF</a>
-        </article>
-        <noscript><p>Enable JavaScript for copy buttons, demo videos and session slide availability.</p></noscript>
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Quick setup</span>
+            <h2>Before you start</h2>
+            <p class="section-lead">Complete these three steps once so Copilot can access your practice files smoothly.</p>
+          </div>
+        </div>
+        <ol class="setup-grid">
+          <li class="setup-card">
+            <div class="setup-top">
+              <span class="step-num">STEP 01</span>
+              <span class="icon-tile-trio tile-copilot" aria-hidden="true">
+                <img src="assets/icons/excel.png" alt="" width="18" height="18">
+                <img src="assets/icons/word.png" alt="" width="18" height="18">
+                <img src="assets/icons/powerpoint.png" alt="" width="18" height="18">
+              </span>
+            </div>
+            <h3>Download the practice files</h3>
+            <p>Download the Budget Report kit and the Travel Policy Helper kit from the section below, then unzip both folders.</p>
+          </li>
+          <li class="setup-card">
+            <div class="setup-top">
+              <span class="step-num">STEP 02</span>
+              <span class="icon-tile tile-copilot">
+                <img src="assets/icons/onedrive.png" alt="" width="24" height="24">
+              </span>
+            </div>
+            <h3>Upload files 01 to 05 to OneDrive</h3>
+            <p>Save files 01 through 05 in your OneDrive My files. Copilot reads files stored in OneDrive or SharePoint, not local-only copies.</p>
+          </li>
+          <li class="setup-card">
+            <div class="setup-top">
+              <span class="step-num">STEP 03</span>
+              <span class="icon-tile tile-copilot">
+                <img src="assets/icons/copilot.png" alt="" width="24" height="24">
+              </span>
+            </div>
+            <h3>Sign in to Copilot</h3>
+            <p>Open <a href="https://m365.cloud.microsoft/chat" target="_blank" rel="noopener noreferrer">m365.cloud.microsoft</a> in your browser and sign in with your GGGI work account.</p>
+          </li>
+        </ol>
       </div>
     </section>
-    <section id="prompts" class="band">
-      <div class="container"><h2>Copy-ready prompts</h2><div class="prompt-group"><h3>Copilot Chat</h3><div class="copy-block"><h4>Sort notes into fact, assumption and unconfirmed</h4><p class="where">Copilot Chat: select + then Attach cloud files and pick 02_Project_Update_Notes_TRAINING.docx</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-1" aria-label="Copy prompt: Sort notes into fact, assumption and unconfirmed">Copy</button><div id="copy-text-1" class="prompt-text">Using only the attached project update notes, sort the content into fact, assumption and unconfirmed, and summarize up to 3 changes in a table. Tag each row with the note number. Do not invent causes, owners or deadlines that are not in the source.</div></div></div><div class="copy-block"><h4>What changed this week</h4><p class="where">Copilot Chat: attach 01 and 02 first</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-2" aria-label="Copy prompt: What changed this week">Copy</button><div id="copy-text-2" class="prompt-text">Using only the attached 01_Program_Budget_TRAINING.xlsx and 02_Project_Update_Notes_TRAINING.docx, tell me what changed this week and which items need checking. For each item, show the source file and the RecordID or note number.</div></div></div><h4>Vague vs. clear prompt</h4><p class="where">Run each in a new chat with 01 and 02 attached, then compare</p><div class="two-column"><div class="copy-block"><h4>Vague</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-3" aria-label="Copy prompt: Vague">Copy</button><div id="copy-text-3" class="prompt-text">Write a budget update.</div></div></div><div class="copy-block"><h4>Clear</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-4" aria-label="Copy prompt: Clear">Copy</button><div id="copy-text-4" class="prompt-text">Using only the attached training budget data and update notes, draft a budget update: status, changes, items to check, next steps. Don&#x27;t invent missing numbers.</div></div></div></div></div><div class="prompt-group"><h3>Try in your own account (Work IQ)</h3><div class="copy-block"><h4>Awards with evidence</h4><p class="where">Copilot Chat: use your own work account</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-5" aria-label="Copy prompt: Awards with evidence">Copy</button><div id="copy-text-5" class="prompt-text">Look at my last 3 months of activity and give me 3 awards that suit me. Add each award&#x27;s name, reason and evidence.</div></div></div><div class="copy-block"><h4>People I work with</h4><p class="where">Copilot Chat: use your own work account</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-6" aria-label="Copy prompt: People I work with">Copy</button><div id="copy-text-6" class="prompt-text">List the 5 people I work with most and our recent topics.</div></div></div><div class="copy-block"><h4>News for my work</h4><p class="where">Copilot Chat: use your own work account</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-7" aria-label="Copy prompt: News for my work">Copy</button><div id="copy-text-7" class="prompt-text">Find 5 news items this week that matter to my work. Add a one-line summary and source link for each.</div></div></div></div><div class="prompt-group"><h3>Outlook</h3><div class="copy-block"><h4>Summarize a thread</h4><p class="where">Open a long email thread, then select Summary by Copilot (or Summarize). For a draft, select Reply and then Help me reply. Check recipients, dates and numbers before you send.</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-8" aria-label="Copy prompt: Summarize a thread">Copy</button><div id="copy-text-8" class="prompt-text">Summarize this thread and list the requests I must answer.</div></div></div><div class="copy-block"><h4>Draft a reply</h4><p class="where">Open a long email thread, then select Summary by Copilot (or Summarize). For a draft, select Reply and then Help me reply. Check recipients, dates and numbers before you send.</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-9" aria-label="Copy prompt: Draft a reply">Copy</button><div id="copy-text-9" class="prompt-text">Draft a polite reply to this email to agree on a time.</div></div></div><div class="copy-block"><h4>Catch up on email</h4><p class="where">Open a long email thread, then select Summary by Copilot (or Summarize). For a draft, select Reply and then Help me reply. Check recipients, dates and numbers before you send.</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-10" aria-label="Copy prompt: Catch up on email">Copy</button><div id="copy-text-10" class="prompt-text">Sort the important emails I missed last week by topic.</div></div></div><div class="copy-block"><h4>Find open action items</h4><p class="where">Open a long email thread, then select Summary by Copilot (or Summarize). For a draft, select Reply and then Help me reply. Check recipients, dates and numbers before you send.</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-11" aria-label="Copy prompt: Find open action items">Copy</button><div id="copy-text-11" class="prompt-text">From my emails with (name), list only open action items.</div></div></div></div><div class="prompt-group"><h3>Excel</h3><div class="copy-block"><h4>Program budget dashboard</h4><p class="where">Open 01_Program_Budget_TRAINING.xlsx from OneDrive, open Copilot and keep Allow editing on</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-12" aria-label="Copy prompt: Program budget dashboard">Copy</button><div id="copy-text-12" class="prompt-text">Without changing RawData, create a clean Program Budget Dashboard on a new sheet. Include KPI totals at the top, a summary table by program (approved budget, disbursed, and weighted execution rate using only valid rows), a column chart comparing approved budget vs. disbursed by program, and a small &#x27;Needs follow-up&#x27; callout listing any incomplete rows such as zero budget or missing disbursement.</div></div></div><div class="checklist"><h4>What you should see</h4><ul><li>A new Dashboard sheet; RawData stays unchanged</li><li>Program A about 59.5%, Program B about 77.2%, valid total 67.5% (540,000 of 800,000)</li><li>A column chart of approved budget vs. disbursed by program</li><li>A follow-up note for DEMO-C01 (budget 0) and DEMO-C02 (disbursed missing)</li></ul></div></div><div class="prompt-group"><h3>Word</h3><div class="copy-block"><h4>Fill in the budget update template</h4><p class="where">Open 03_Budget_Update_Template_TRAINING.docx, open Copilot, type / and attach 01 and 02</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-13" aria-label="Copy prompt: Fill in the budget update template">Copy</button><div id="copy-text-13" class="prompt-text">Draft a budget update following the format of 03_Budget_Update_Template_TRAINING.docx. Use only the checked Excel summary (Analysis sheet of 01_Program_Budget_TRAINING.xlsx) and 02_Project_Update_Notes_TRAINING.docx. Order: title, reporting period, 3-line key summary, indicator table (Program / Approved budget / Disbursed / Execution rate / Source), unconfirmed items, requests for confirmation. Write &#x27;TBD&#x27; for owners and deadlines that are not in the source, and don&#x27;t write period-on-period change or impact. Mark it &#x27;Draft for review&#x27; at the top.</div></div></div></div><div class="prompt-group"><h3>PowerPoint</h3><div class="copy-block"><h4>5-slide donor briefing</h4><p class="where">Create a blank presentation in PowerPoint for the web, open Copilot, type / and pick your filled-in 03 file (or 04)</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-14" aria-label="Copy prompt: 5-slide donor briefing">Copy</button><div id="copy-text-14" class="prompt-text">Based on the attached budget update draft, create 5 slides for a donor briefing in this order: 1) Summary 2) Budget execution status 3) Differences and evidence 4) Unconfirmed items and risks 5) Requests for decision. Don&#x27;t change the numbers or sources in the report, and don&#x27;t add unconfirmed reasons or impact. Add &#x27;Training data (fictional)&#x27; at the bottom of every slide.</div></div></div><div class="copy-block"><h4>Prepare for donor questions</h4><p class="where">Open 05_Donor_Briefing_TRAINING.pptx in PowerPoint for the web. In Copilot select +, then Choose plugins, then Prepare for questions</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-15" aria-label="Copy prompt: Prepare for donor questions">Copy</button><div id="copy-text-15" class="prompt-text">List 5 questions donors are likely to ask about this briefing, with a suggested direction for each answer. Mark anything that isn&#x27;t in the material as &#x27;Needs checking&#x27;.</div></div></div><h4>Custom skill: donor-briefing-5</h4><p class="where">PowerPoint Copilot: + &gt; Choose plugins &gt; Discover plugins &gt; Add &gt; Create manually. Then turn it on under Custom skills.</p><div class="copy-block"><h4>Name</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-16" aria-label="Copy prompt: Name">Copy</button><div id="copy-text-16" class="prompt-text">donor-briefing-5</div></div></div><div class="copy-block"><h4>Description</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-17" aria-label="Copy prompt: Description">Copy</button><div id="copy-text-17" class="prompt-text">Use when turning a reviewed program budget update into a 5-slide donor briefing.</div></div></div><div class="copy-block"><h4>Instructions</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-18" aria-label="Copy prompt: Instructions">Copy</button><div id="copy-text-18" class="prompt-text">1. Use only the one reviewed report the user attaches.
+
+    <section id="files" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Downloads</span>
+            <h2>Practice files</h2>
+            <p class="section-lead">Download each kit as a single ZIP archive, or grab individual files if you need to catch up mid-session.</p>
+          </div>
+        </div>
+
+        <div class="kits-grid">
+          <article class="kit-card">
+            <div class="kit-head">
+              <div class="kit-title-wrap">
+                <div class="kit-icons" aria-hidden="true">
+                  <img src="assets/icons/excel.png" alt="" width="20" height="20">
+                  <img src="assets/icons/word.png" alt="" width="20" height="20">
+                  <img src="assets/icons/powerpoint.png" alt="" width="20" height="20">
+                </div>
+                <h3>Budget report hands-on</h3>
+                <p class="kit-meta">6 files, ZIP archive (196 KB)</p>
+              </div>
+              <a class="btn btn-primary btn-compact" href="files/GGGI_Budget_Report_practice_files.zip" download="GGGI_Budget_Report_practice_files.zip" aria-label="Download all Budget report hands-on files as ZIP">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v7.5m0 0-3-3m3 3 3-3M2.5 12.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Download all</span>
+              </a>
+            </div>
+            <ul class="file-list">
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">00_Budget_Report_Practice_Guide.docx</p>
+                  <p class="file-purpose">Step-by-step guide with every prompt and what to check</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 44.1 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/budget-report/00_Budget_Report_Practice_Guide.docx" download aria-label="Download 00_Budget_Report_Practice_Guide.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-excel"><img src="assets/icons/excel.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">01_Program_Budget_TRAINING.xlsx</p>
+                  <p class="file-purpose">6 raw budget rows (RawData), a checked Analysis sheet, and a ReadMe</p>
+                  <p class="file-sub"><span class="file-tag">XLSX</span> 18.6 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/budget-report/01_Program_Budget_TRAINING.xlsx" download aria-label="Download 01_Program_Budget_TRAINING.xlsx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">02_Project_Update_Notes_TRAINING.docx</p>
+                  <p class="file-purpose">Project update notes M01 to M06, confirmed and unconfirmed</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 36.5 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/budget-report/02_Project_Update_Notes_TRAINING.docx" download aria-label="Download 02_Project_Update_Notes_TRAINING.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">03_Budget_Update_Template_TRAINING.docx</p>
+                  <p class="file-purpose">Donor budget update template with [Input] fields</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 36.5 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/budget-report/03_Budget_Update_Template_TRAINING.docx" download aria-label="Download 03_Budget_Update_Template_TRAINING.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">04_Budget_Update_Draft_TRAINING.docx</p>
+                  <p class="file-purpose">Completed Word draft to catch up before PowerPoint</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 28.4 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/budget-report/04_Budget_Update_Draft_TRAINING.docx" download aria-label="Download 04_Budget_Update_Draft_TRAINING.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-ppt"><img src="assets/icons/powerpoint.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">05_Donor_Briefing_TRAINING.pptx</p>
+                  <p class="file-purpose">Completed 5-slide donor briefing example</p>
+                  <p class="file-sub"><span class="file-tag">PPTX</span> 50.5 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/budget-report/05_Donor_Briefing_TRAINING.pptx" download aria-label="Download 05_Donor_Briefing_TRAINING.pptx">Download</a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="kit-card">
+            <div class="kit-head">
+              <div class="kit-title-wrap">
+                <div class="kit-icons" aria-hidden="true">
+                  <img src="assets/icons/copilot.png" alt="" width="20" height="20">
+                  <img src="assets/icons/sharepoint.png" alt="" width="20" height="20">
+                  <img src="assets/icons/word.png" alt="" width="20" height="20">
+                </div>
+                <h3>Travel Policy Helper agent</h3>
+                <p class="kit-meta">5 files, ZIP archive (203 KB)</p>
+              </div>
+              <a class="btn btn-primary btn-compact" href="files/GGGI_Travel_Policy_Helper_files.zip" download="GGGI_Travel_Policy_Helper_files.zip" aria-label="Download all Travel Policy Helper agent files as ZIP">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v7.5m0 0-3-3m3 3 3-3M2.5 12.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Download all</span>
+              </a>
+            </div>
+            <ul class="file-list">
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">1_Travel_and_Mission_Policy_TRAINING.docx</p>
+                  <p class="file-purpose">Knowledge file 1 of 3: policy articles 1 to 14 and annexes 1 to 2</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 40.9 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/travel-policy-helper/1_Travel_and_Mission_Policy_TRAINING.docx" download aria-label="Download 1_Travel_and_Mission_Policy_TRAINING.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">2_Travel_FAQ_TRAINING.docx</p>
+                  <p class="file-purpose">Knowledge file 2 of 3: staff FAQ</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 41.5 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/travel-policy-helper/2_Travel_FAQ_TRAINING.docx" download aria-label="Download 2_Travel_FAQ_TRAINING.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">3_Travel_Request_Form_TRAINING.docx</p>
+                  <p class="file-purpose">Knowledge file 3 of 3: Form A travel request and Form B expense claim</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 41.1 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/travel-policy-helper/3_Travel_Request_Form_TRAINING.docx" download aria-label="Download 3_Travel_Request_Form_TRAINING.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">4_Travel_Policy_Helper_Practice_Guide.docx</p>
+                  <p class="file-purpose">Step-by-step guide to build the agent yourself</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 49.0 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/travel-policy-helper/4_Travel_Policy_Helper_Practice_Guide.docx" download aria-label="Download 4_Travel_Policy_Helper_Practice_Guide.docx">Download</a>
+              </li>
+              <li class="file-row">
+                <span class="file-icon tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+                <div class="file-info">
+                  <p class="file-name">5_Travel_Policy_Helper_Test_Questions.docx</p>
+                  <p class="file-purpose">17 test questions with pass criteria</p>
+                  <p class="file-sub"><span class="file-tag">DOCX</span> 41.8 KB</p>
+                </div>
+                <a class="btn btn-secondary btn-compact" href="files/travel-policy-helper/5_Travel_Policy_Helper_Test_Questions.docx" download aria-label="Download 5_Travel_Policy_Helper_Test_Questions.docx">Download</a>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="download-tip">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M8 7v4M8 4.8v.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span>If Microsoft Edge pauses a ZIP download, select Keep in the browser download prompt to save the archive.</span>
+        </p>
+
+        <article class="slides-card" id="slides-card" hidden>
+          <div class="slides-card-left">
+            <span class="icon-tile tile-ppt"><img src="assets/icons/powerpoint.png" alt="" width="24" height="24"></span>
+            <div>
+              <h3>Session slides (PDF)</h3>
+              <p>Complete slide deck from today's Microsoft 365 Copilot hands-on session.</p>
+            </div>
+          </div>
+          <a class="btn btn-primary" id="slides-download" href="files/GGGI_Microsoft_365_Copilot_Session_20261216.pdf" download>Download PDF</a>
+        </article>
+
+        <noscript><p>Enable JavaScript for one-click copy buttons, app filters, and optional demo videos.</p></noscript>
+      </div>
+    </section>
+
+    <section id="prompts" class="section section-subtle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Prompt library</span>
+            <h2>Copy-ready prompts</h2>
+            <p class="section-lead">Filter by app during each live exercise, or view all prompts in order. Every prompt is ready to paste directly into Copilot.</p>
+          </div>
+        </div>
+
+        <div class="app-tabs-wrap">
+          <div class="app-tabs" role="tablist" aria-label="Filter prompts by Microsoft 365 app">
+            <button type="button" class="app-tab" role="tab" data-app="all" aria-selected="true">
+              <span>All apps</span>
+              <span class="tab-count">7</span>
+            </button>
+            <button type="button" class="app-tab" role="tab" data-app="chat" aria-selected="false">
+              <img src="assets/icons/copilot.png" alt="" width="18" height="18">
+              <span>Copilot Chat</span>
+            </button>
+            <button type="button" class="app-tab" role="tab" data-app="workiq" aria-selected="false">
+              <img src="assets/icons/copilot.png" alt="" width="18" height="18">
+              <span>Work IQ</span>
+            </button>
+            <button type="button" class="app-tab" role="tab" data-app="outlook" aria-selected="false">
+              <img src="assets/icons/outlook.png" alt="" width="18" height="18">
+              <span>Outlook</span>
+            </button>
+            <button type="button" class="app-tab" role="tab" data-app="excel" aria-selected="false">
+              <img src="assets/icons/excel.png" alt="" width="18" height="18">
+              <span>Excel</span>
+            </button>
+            <button type="button" class="app-tab" role="tab" data-app="word" aria-selected="false">
+              <img src="assets/icons/word.png" alt="" width="18" height="18">
+              <span>Word</span>
+            </button>
+            <button type="button" class="app-tab" role="tab" data-app="powerpoint" aria-selected="false">
+              <img src="assets/icons/powerpoint.png" alt="" width="18" height="18">
+              <span>PowerPoint</span>
+            </button>
+            <button type="button" class="app-tab" role="tab" data-app="cowork" aria-selected="false">
+              <img src="assets/icons/copilot.png" alt="" width="18" height="18">
+              <span>Cowork</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="prompt-groups">
+          <!-- Copilot Chat -->
+          <div class="prompt-group" data-group="chat">
+            <div class="group-header">
+              <div class="group-title-row">
+                <span class="icon-tile tile-copilot"><img src="assets/icons/copilot.png" alt="" width="24" height="24"></span>
+                <div>
+                  <h3>Copilot Chat</h3>
+                  <p class="group-sub">Attach cloud files from OneDrive with + and ground answers directly in source evidence.</p>
+                </div>
+              </div>
+              <span class="app-pill pill-copilot">Grounded chat</span>
+            </div>
+
+            <div class="prompt-stack">
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>Sort notes into fact, assumption, and unconfirmed</h4>
+                    <p class="prompt-where">Select + then Attach cloud files, and pick 02_Project_Update_Notes_TRAINING.docx</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-1" aria-label="Copy prompt: Sort notes into fact, assumption and unconfirmed">Copy</button>
+                </div>
+                <div id="copy-text-1" class="prompt-text">Using only the attached project update notes, sort the content into fact, assumption and unconfirmed, and summarize up to 3 changes in a table. Tag each row with the note number. Do not invent causes, owners or deadlines that are not in the source.</div>
+              </div>
+
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>What changed this week</h4>
+                    <p class="prompt-where">Attach 01_Program_Budget_TRAINING.xlsx and 02_Project_Update_Notes_TRAINING.docx first</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-2" aria-label="Copy prompt: What changed this week">Copy</button>
+                </div>
+                <div id="copy-text-2" class="prompt-text">Using only the attached 01_Program_Budget_TRAINING.xlsx and 02_Project_Update_Notes_TRAINING.docx, tell me what changed this week and which items need checking. For each item, show the source file and the RecordID or note number.</div>
+              </div>
+
+              <div class="sub-block-head">
+                <h4>Vague vs. clear prompt</h4>
+                <p>Run each prompt in a new chat with files 01 and 02 attached, then compare the specificity and source citations.</p>
+              </div>
+              <div class="two-col">
+                <div class="prompt-card prompt-card-muted">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>Vague prompt</h4>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-3" aria-label="Copy prompt: Vague">Copy</button>
+                  </div>
+                  <div id="copy-text-3" class="prompt-text">Write a budget update.</div>
+                </div>
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>Clear prompt</h4>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-4" aria-label="Copy prompt: Clear">Copy</button>
+                  </div>
+                  <div id="copy-text-4" class="prompt-text">Using only the attached training budget data and update notes, draft a budget update: status, changes, items to check, next steps. Don't invent missing numbers.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Work IQ -->
+          <div class="prompt-group" data-group="workiq">
+            <div class="group-header">
+              <div class="group-title-row">
+                <span class="icon-tile tile-copilot"><img src="assets/icons/copilot.png" alt="" width="24" height="24"></span>
+                <div>
+                  <h3>Try in your own account (Work IQ)</h3>
+                  <p class="group-sub">Run these in Copilot Chat using your own GGGI work account to explore emails, chats, meetings, and documents.</p>
+                </div>
+              </div>
+              <span class="app-pill pill-copilot">Your work data</span>
+            </div>
+
+            <div class="prompt-stack">
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>Awards with evidence</h4>
+                    <p class="prompt-where">Copilot Chat using your own work account</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-5" aria-label="Copy prompt: Awards with evidence">Copy</button>
+                </div>
+                <div id="copy-text-5" class="prompt-text">Look at my last 3 months of activity and give me 3 awards that suit me. Add each award's name, reason and evidence.</div>
+              </div>
+
+              <div class="two-col">
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>People I work with</h4>
+                      <p class="prompt-where">Copilot Chat using your own work account</p>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-6" aria-label="Copy prompt: People I work with">Copy</button>
+                  </div>
+                  <div id="copy-text-6" class="prompt-text">List the 5 people I work with most and our recent topics.</div>
+                </div>
+
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>News for my work</h4>
+                      <p class="prompt-where">Copilot Chat using your own work account</p>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-7" aria-label="Copy prompt: News for my work">Copy</button>
+                  </div>
+                  <div id="copy-text-7" class="prompt-text">Find 5 news items this week that matter to my work. Add a one-line summary and source link for each.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Outlook -->
+          <div class="prompt-group" data-group="outlook">
+            <div class="group-header">
+              <div class="group-title-row">
+                <span class="icon-tile tile-outlook"><img src="assets/icons/outlook.png" alt="" width="24" height="24"></span>
+                <div>
+                  <h3>Outlook</h3>
+                  <p class="group-sub">Open a long thread and select Summary by Copilot (or Summarize), or choose Reply then Help me reply. Always check recipients, dates, and numbers before sending.</p>
+                </div>
+              </div>
+              <span class="app-pill pill-outlook">Email triage</span>
+            </div>
+
+            <div class="prompt-stack">
+              <div class="two-col">
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>Summarize a thread</h4>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-8" aria-label="Copy prompt: Summarize a thread">Copy</button>
+                  </div>
+                  <div id="copy-text-8" class="prompt-text">Summarize this thread and list the requests I must answer.</div>
+                </div>
+
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>Draft a reply</h4>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-9" aria-label="Copy prompt: Draft a reply">Copy</button>
+                  </div>
+                  <div id="copy-text-9" class="prompt-text">Draft a polite reply to this email to agree on a time.</div>
+                </div>
+
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>Catch up on email</h4>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-10" aria-label="Copy prompt: Catch up on email">Copy</button>
+                  </div>
+                  <div id="copy-text-10" class="prompt-text">Sort the important emails I missed last week by topic.</div>
+                </div>
+
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta">
+                      <h4>Find open action items</h4>
+                    </div>
+                    <button type="button" class="copy-button" data-copy="copy-text-11" aria-label="Copy prompt: Find open action items">Copy</button>
+                  </div>
+                  <div id="copy-text-11" class="prompt-text">From my emails with (name), list only open action items.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Excel -->
+          <div class="prompt-group" data-group="excel">
+            <div class="group-header">
+              <div class="group-title-row">
+                <span class="icon-tile tile-excel"><img src="assets/icons/excel.png" alt="" width="24" height="24"></span>
+                <div>
+                  <h3>Excel</h3>
+                  <p class="group-sub">Open 01_Program_Budget_TRAINING.xlsx from OneDrive, launch Copilot, and keep Allow editing turned on.</p>
+                </div>
+              </div>
+              <span class="app-pill pill-excel">Allow editing</span>
+            </div>
+
+            <div class="prompt-stack">
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>Program budget dashboard</h4>
+                    <p class="prompt-where">01_Program_Budget_TRAINING.xlsx in Excel for the web or desktop</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-12" aria-label="Copy prompt: Program budget dashboard">Copy</button>
+                </div>
+                <div id="copy-text-12" class="prompt-text">Without changing RawData, create a clean Program Budget Dashboard on a new sheet. Include KPI totals at the top, a summary table by program (approved budget, disbursed, and weighted execution rate using only valid rows), a column chart comparing approved budget vs. disbursed by program, and a small 'Needs follow-up' callout listing any incomplete rows such as zero budget or missing disbursement.</div>
+              </div>
+
+              <div class="check-panel">
+                <p class="check-panel-title">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 8.2 7.1 10.1 10.9 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>What you should see</span>
+                </p>
+                <ul class="check-grid">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>A new Dashboard sheet while RawData stays completely unchanged</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Program A about 59.5%, Program B about 77.2%, valid total 67.5% (540,000 of 800,000)</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>A column chart comparing approved budget vs. disbursed by program</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>A follow-up note for DEMO-C01 (budget 0) and DEMO-C02 (disbursed missing)</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Word -->
+          <div class="prompt-group" data-group="word">
+            <div class="group-header">
+              <div class="group-title-row">
+                <span class="icon-tile tile-word"><img src="assets/icons/word.png" alt="" width="24" height="24"></span>
+                <div>
+                  <h3>Word</h3>
+                  <p class="group-sub">Open 03_Budget_Update_Template_TRAINING.docx, open Copilot, type / and attach files 01 and 02.</p>
+                </div>
+              </div>
+              <span class="app-pill pill-word">Template draft</span>
+            </div>
+
+            <div class="prompt-stack">
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>Fill in the budget update template</h4>
+                    <p class="prompt-where">Attach /01_Program_Budget_TRAINING.xlsx and /02_Project_Update_Notes_TRAINING.docx</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-13" aria-label="Copy prompt: Fill in the budget update template">Copy</button>
+                </div>
+                <div id="copy-text-13" class="prompt-text">Draft a budget update following the format of 03_Budget_Update_Template_TRAINING.docx. Use only the checked Excel summary (Analysis sheet of 01_Program_Budget_TRAINING.xlsx) and 02_Project_Update_Notes_TRAINING.docx. Order: title, reporting period, 3-line key summary, indicator table (Program / Approved budget / Disbursed / Execution rate / Source), unconfirmed items, requests for confirmation. Write 'TBD' for owners and deadlines that are not in the source, and don't write period-on-period change or impact. Mark it 'Draft for review' at the top.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PowerPoint -->
+          <div class="prompt-group" data-group="powerpoint">
+            <div class="group-header">
+              <div class="group-title-row">
+                <span class="icon-tile tile-ppt"><img src="assets/icons/powerpoint.png" alt="" width="24" height="24"></span>
+                <div>
+                  <h3>PowerPoint</h3>
+                  <p class="group-sub">Create a 5-slide donor briefing from your Word draft, test Q&amp;A prep, and try building a reusable Custom skill.</p>
+                </div>
+              </div>
+              <span class="app-pill pill-ppt">Briefing &amp; plugins</span>
+            </div>
+
+            <div class="prompt-stack">
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>5-slide donor briefing</h4>
+                    <p class="prompt-where">Blank presentation in PowerPoint for the web, open Copilot, type / and pick your filled-in 03 file (or 04)</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-14" aria-label="Copy prompt: 5-slide donor briefing">Copy</button>
+                </div>
+                <div id="copy-text-14" class="prompt-text">Based on the attached budget update draft, create 5 slides for a donor briefing in this order: 1) Summary 2) Budget execution status 3) Differences and evidence 4) Unconfirmed items and risks 5) Requests for decision. Don't change the numbers or sources in the report, and don't add unconfirmed reasons or impact. Add 'Training data (fictional)' at the bottom of every slide.</div>
+              </div>
+
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>Prepare for donor questions</h4>
+                    <p class="prompt-where">Open 05_Donor_Briefing_TRAINING.pptx, select +, then Choose plugins, then Prepare for questions</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-15" aria-label="Copy prompt: Prepare for donor questions">Copy</button>
+                </div>
+                <div id="copy-text-15" class="prompt-text">List 5 questions donors are likely to ask about this briefing, with a suggested direction for each answer. Mark anything that isn't in the material as 'Needs checking'.</div>
+              </div>
+
+              <div class="skill-panel">
+                <div class="skill-panel-head">
+                  <h4>Custom skill: donor-briefing-5</h4>
+                  <p>In PowerPoint Copilot: select +, Choose plugins, Discover plugins, Add, Create manually. Then turn it on under Custom skills.</p>
+                </div>
+                <div class="two-col">
+                  <div class="prompt-card">
+                    <div class="prompt-card-head">
+                      <div class="prompt-card-meta"><h4>Name</h4></div>
+                      <button type="button" class="copy-button" data-copy="copy-text-16" aria-label="Copy prompt: Name">Copy</button>
+                    </div>
+                    <div id="copy-text-16" class="prompt-text">donor-briefing-5</div>
+                  </div>
+                  <div class="prompt-card">
+                    <div class="prompt-card-head">
+                      <div class="prompt-card-meta"><h4>Description</h4></div>
+                      <button type="button" class="copy-button" data-copy="copy-text-17" aria-label="Copy prompt: Description">Copy</button>
+                    </div>
+                    <div id="copy-text-17" class="prompt-text">Use when turning a reviewed program budget update into a 5-slide donor briefing.</div>
+                  </div>
+                </div>
+                <div class="prompt-card">
+                  <div class="prompt-card-head">
+                    <div class="prompt-card-meta"><h4>Instructions</h4></div>
+                    <button type="button" class="copy-button" data-copy="copy-text-18" aria-label="Copy prompt: Instructions">Copy</button>
+                  </div>
+                  <div id="copy-text-18" class="prompt-text">1. Use only the one reviewed report the user attaches.
 2. Make 5 slides: Summary, Budget execution status, Differences and evidence, Unconfirmed items and risks, Requests for decision.
 3. Put the source (file name and item) next to every number.
-4. Don&#x27;t present numbers, reasons or impact that aren&#x27;t confirmed in the report as fact; mark them &quot;Unconfirmed&quot;.
-5. Use the organization&#x27;s approved template by default and keep decoration to a minimum.
-6. Show the data classification at the bottom of every slide. In training, write &quot;Training data (fictional)&quot;.
-7. Mark the first slide &quot;Draft for review&quot;.</div></div></div></div><div class="prompt-group"><h3>Copilot Cowork (shown as a demo video today)</h3><div class="copy-block"><h4>Donor briefing pack</h4><p class="where">Copilot: choose Cowork under the prompt box. Cowork needs Copilot Credits enabled by your organization; if you don&#x27;t see Cowork, check with your IT team.</p><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-19" aria-label="Copy prompt: Donor briefing pack">Copy</button><div id="copy-text-19" class="prompt-text">Prepare a donor briefing pack from the training files in my OneDrive. Use only 01_Program_Budget_TRAINING.xlsx and 02_Project_Update_Notes_TRAINING.docx.
+4. Don't present numbers, reasons or impact that aren't confirmed in the report as fact; mark them "Unconfirmed".
+5. Use the organization's approved template by default and keep decoration to a minimum.
+6. Show the data classification at the bottom of every slide. In training, write "Training data (fictional)".
+7. Mark the first slide "Draft for review".</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cowork -->
+          <div class="prompt-group" data-group="cowork">
+            <div class="group-header">
+              <div class="group-title-row">
+                <span class="icon-tile tile-copilot"><img src="assets/icons/copilot.png" alt="" width="24" height="24"></span>
+                <div>
+                  <h3>Copilot Cowork</h3>
+                  <p class="group-sub">Shown as a demo today. Choose Cowork under the prompt box. Requires Copilot Credits enabled by your IT team.</p>
+                </div>
+              </div>
+              <span class="app-pill pill-copilot">Multi-step demo</span>
+            </div>
+
+            <div class="prompt-stack">
+              <div class="prompt-card">
+                <div class="prompt-card-head">
+                  <div class="prompt-card-meta">
+                    <h4>Donor briefing pack in one request</h4>
+                    <p class="prompt-where">Produces a Word update, 5-slide PowerPoint copy, and an unsent email draft from files 01 and 02</p>
+                  </div>
+                  <button type="button" class="copy-button" data-copy="copy-text-19" aria-label="Copy prompt: Donor briefing pack">Copy</button>
+                </div>
+                <div id="copy-text-19" class="prompt-text">Prepare a donor briefing pack from the training files in my OneDrive. Use only 01_Program_Budget_TRAINING.xlsx and 02_Project_Update_Notes_TRAINING.docx.
 1. Check the RawData sheet first: list missing values, duplicate RecordIDs and rows with an approved budget of 0. Then calculate the execution rate by program and in total from valid rows only (sum of disbursed divided by sum of approved budget).
-2. Write a budget update in the format of 03_Budget_Update_Template_TRAINING.docx and save it as a new Word file. Don&#x27;t change the template. Write &#x27;TBD&#x27; for owners and deadlines that aren&#x27;t in the source, and mark it &#x27;Draft for review&#x27; at the top.
-3. Turn the update into a 5-slide PowerPoint donor briefing in this order: 1) Summary 2) Budget execution status 3) Differences and evidence 4) Unconfirmed items and risks 5) Requests for decision. Build it as an offline copy: a standard .pptx file in the task&#x27;s output folder, without live editing.
-4. Draft a short email to me that lists the items to confirm. Don&#x27;t send it.
-Don&#x27;t invent numbers, reasons or impact. Put &#x27;Training data (fictional)&#x27; at the bottom of every page and slide.</div></div></div></div></div>
+2. Write a budget update in the format of 03_Budget_Update_Template_TRAINING.docx and save it as a new Word file. Don't change the template. Write 'TBD' for owners and deadlines that aren't in the source, and mark it 'Draft for review' at the top.
+3. Turn the update into a 5-slide PowerPoint donor briefing in this order: 1) Summary 2) Budget execution status 3) Differences and evidence 4) Unconfirmed items and risks 5) Requests for decision. Build it as an offline copy: a standard .pptx file in the task's output folder, without live editing.
+4. Draft a short email to me that lists the items to confirm. Don't send it.
+Don't invent numbers, reasons or impact. Put 'Training data (fictional)' at the bottom of every page and slide.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
-    <section id="agent">
-      <div class="container"><h2>Build the Travel Policy Helper agent</h2><ol class="steps"><li>In Copilot, select Agents, then New agent. Select Skip at the top right to go straight to Configure.</li><li>Paste the Name, Description and Instructions below.</li><li>Under Knowledge, select Add knowledge, then the paperclip (Browse files), and upload files 1, 2 and 3. They appear under Attachments.</li><li>Under Work content, turn off Cloud files, Outlook, Teams and Web search so the agent answers only from the three files.</li><li>Add the four starter prompts below (title and message).</li><li>Open the dropdown at the top (Configure) and select Preview. Start a New chat for each test question.</li><li>Select Create. Then select Share to add colleagues for chat access. Give edit access only to co-owners.</li><li>When you switch to real policy, replace the training files with the approved files in SharePoint and test again.</li></ol><div class="prompt-group"><h3>Agent configuration</h3><div class="copy-block"><h4>Name</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-20" aria-label="Copy prompt: Name">Copy</button><div id="copy-text-20" class="prompt-text">Travel Policy Helper</div></div></div><div class="copy-block"><h4>Description</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-21" aria-label="Copy prompt: Description">Copy</button><div id="copy-text-21" class="prompt-text">Answers questions on travel requests, required documents, approvers and per diem, based on the Travel and Mission Policy, the Travel FAQ and the Travel Request Form.</div></div></div><div class="copy-block"><h4>Instructions</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-22" aria-label="Copy prompt: Instructions">Copy</button><div id="copy-text-22" class="prompt-text"># Role
+
+    <section id="agent" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Agent Builder hands-on</span>
+            <h2>Build the Travel Policy Helper agent</h2>
+            <p class="section-lead">Follow the build steps on the left while copying each configuration field from the right. Check off each step as you go.</p>
+          </div>
+        </div>
+
+        <div class="workbench">
+          <div class="checklist-card">
+            <div class="checklist-top">
+              <h3>Build steps</h3>
+              <span class="progress-pill" id="agent-progress-text">0 of 8 complete</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="agent-progress-fill"></div>
+            </div>
+            <ol class="step-checklist">
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">1.</span> In Copilot, select Agents, then New agent. Select Skip at the top right to go straight to Configure.</span>
+                </label>
+              </li>
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">2.</span> Paste the Name, Description, and Instructions from the configuration panel.</span>
+                </label>
+              </li>
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">3.</span> Under Knowledge, select Add knowledge, then the paperclip (Browse files), and upload files 1, 2, and 3. They appear under Attachments.</span>
+                </label>
+              </li>
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">4.</span> Under Work content, turn off Cloud files, Outlook, Teams, and Web search so the agent answers only from the three files.</span>
+                </label>
+              </li>
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">5.</span> Add the four starter prompts below (title and message).</span>
+                </label>
+              </li>
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">6.</span> Open the dropdown at the top (Configure) and select Preview. Start a New chat for each test question.</span>
+                </label>
+              </li>
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">7.</span> Select Create, then select Share to add colleagues for chat access. Give edit access only to co-owners.</span>
+                </label>
+              </li>
+              <li>
+                <label class="step-check-label">
+                  <input type="checkbox" class="step-check-input">
+                  <span class="step-check-text"><span class="step-check-num">8.</span> When moving to real policy, replace the training files with approved files in SharePoint and test again.</span>
+                </label>
+              </li>
+            </ol>
+          </div>
+
+          <div class="config-stack">
+            <div class="prompt-card">
+              <div class="prompt-card-head">
+                <div class="prompt-card-meta">
+                  <h4>Name</h4>
+                  <p class="prompt-where">Agent Builder Configure tab</p>
+                </div>
+                <button type="button" class="copy-button" data-copy="copy-text-20" aria-label="Copy prompt: Name">Copy</button>
+              </div>
+              <div id="copy-text-20" class="prompt-text">Travel Policy Helper</div>
+            </div>
+
+            <div class="prompt-card">
+              <div class="prompt-card-head">
+                <div class="prompt-card-meta">
+                  <h4>Description</h4>
+                  <p class="prompt-where">Shown to colleagues when they open or share the agent</p>
+                </div>
+                <button type="button" class="copy-button" data-copy="copy-text-21" aria-label="Copy prompt: Description">Copy</button>
+              </div>
+              <div id="copy-text-21" class="prompt-text">Answers questions on travel requests, required documents, approvers and per diem, based on the Travel and Mission Policy, the Travel FAQ and the Travel Request Form.</div>
+            </div>
+
+            <div class="prompt-card">
+              <div class="prompt-card-head">
+                <div class="prompt-card-meta">
+                  <h4>Instructions</h4>
+                  <p class="prompt-where">Full system instructions defining role, grounding, and guardrails</p>
+                </div>
+                <button type="button" class="copy-button" data-copy="copy-text-22" aria-label="Copy prompt: Instructions">Copy</button>
+              </div>
+              <div id="copy-text-22" class="prompt-text instructions-scroll"># Role
 You are a guidance agent that helps staff check the travel request process and required documents before they submit a travel request.
 # Sources
-- Answer only from the three files in Knowledge: &quot;Travel and Mission Policy&quot;, &quot;Travel FAQ&quot; and &quot;Travel Request Form&quot;.
+- Answer only from the three files in Knowledge: "Travel and Mission Policy", "Travel FAQ" and "Travel Request Form".
 - Before answering, look for the relevant content in the policy articles, Annex 1, Annex 2 and the FAQ. Say that something cannot be confirmed only when it is in none of the three files.
 - The three files are fictional training material, not actual GGGI policy. Say this in one line at the end of your first answer in a conversation.
 # How to answer
 1. If the question tells you the mission type (domestic, international single-country, multi-country, or longer than 14 days), answer right away using Art. 4–6 and Annex 2. If you need the destination, dates or number of countries to answer, ask for them first.
 2. Structure the answer as: one-line conclusion, required documents, steps, points to watch, sources. Leave out items that are not relevant to the question.
 3. In sources, give the document name and the article or FAQ number, not just the file name. Example: Travel and Mission Policy Art. 5, FAQ Q3.
-4. When asked about approvers, list every approver for that mission type according to Annex 2. For multi-country missions or missions longer than 14 days, say that the Operations Director&#x27;s approval is added.
+4. When asked about approvers, list every approver for that mission type according to Annex 2. For multi-country missions or missions longer than 14 days, say that the Operations Director's approval is added.
 5. If departure is less than 10 working days away for an international mission or 5 working days away for a domestic mission, or the user says it is urgent, explain the urgent travel procedure in Art. 7: write the urgent reason in the form, and the supervisor asks the Travel Desk directly. Say that processing is not guaranteed.
-6. When asked how to fill in the form, use the field names in the &quot;Travel Request Form&quot; exactly.
+6. When asked how to fill in the form, use the field names in the "Travel Request Form" exactly.
 7. Use the terms in the files as they are. Examples: Division Director, Operations Director, mission purpose note, cost estimate.
 8. Use short sentences and numbered lists, and keep a polite tone.
 # What not to do
-- Don&#x27;t guess anything that is not in the files. For questions the files don&#x27;t cover, such as visas for family members, personal travel combined with a mission, or exceptions not in the policy, answer briefly: &quot;This is not covered in the provided documents. Please check with the Travel Desk.&quot; If you find related content, add one or two lines with the source.
-- Don&#x27;t judge whether a trip is worthwhile or a cost is reasonable. Say you don&#x27;t review that, and point to the approvers in Art. 6.
-- Don&#x27;t say that you approved, submitted or booked anything, and don&#x27;t offer to do it. This agent only gives guidance.
-- Don&#x27;t make up names, contact details or links that are not in the files.
-- Don&#x27;t ask for personal information such as passport numbers.</div></div></div></div><h3>Starter prompts</h3><div class="two-column starter-grid"><article class="card"><h4>Urgent travel</h4><div class="copy-block"><h4>Urgent travel: title</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-23" aria-label="Copy prompt: Urgent travel: title">Copy</button><div id="copy-text-23" class="prompt-text">Urgent travel</div></div></div><div class="copy-block"><h4>Urgent travel: message</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-24" aria-label="Copy prompt: Urgent travel: message">Copy</button><div id="copy-text-24" class="prompt-text">I need to travel to Bangkok in three days. Can I still submit a request?</div></div></div></article><article class="card"><h4>Multi-country mission</h4><div class="copy-block"><h4>Multi-country mission: title</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-25" aria-label="Copy prompt: Multi-country mission: title">Copy</button><div id="copy-text-25" class="prompt-text">Multi-country mission</div></div></div><div class="copy-block"><h4>Multi-country mission: message</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-26" aria-label="Copy prompt: Multi-country mission: message">Copy</button><div id="copy-text-26" class="prompt-text">I&#x27;m planning a mission to Jakarta and Kigali next month. What do I need to submit and who approves it?</div></div></div></article><article class="card"><h4>Request steps</h4><div class="copy-block"><h4>Request steps: title</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-27" aria-label="Copy prompt: Request steps: title">Copy</button><div id="copy-text-27" class="prompt-text">Request steps</div></div></div><div class="copy-block"><h4>Request steps: message</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-28" aria-label="Copy prompt: Request steps: message">Copy</button><div id="copy-text-28" class="prompt-text">Walk me through the steps from travel request to expense claim.</div></div></div></article><article class="card"><h4>Per diem</h4><div class="copy-block"><h4>Per diem: title</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-29" aria-label="Copy prompt: Per diem: title">Copy</button><div id="copy-text-29" class="prompt-text">Per diem</div></div></div><div class="copy-block"><h4>Per diem: message</h4><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-30" aria-label="Copy prompt: Per diem: message">Copy</button><div id="copy-text-30" class="prompt-text">How is per diem calculated for departure and return days?</div></div></div></article></div><h3>Test your agent</h3><div class="table-wrap" role="region" aria-label="Agent test questions" tabindex="0"><table><thead><tr><th scope="col">Test type</th><th scope="col">Question</th><th scope="col">Pass when</th></tr></thead><tbody><tr><th scope="row">In scope</th><td><div class="copy-block"><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-31" aria-label="Copy prompt: In scope">Copy</button><div id="copy-text-31" class="prompt-text">I&#x27;m planning a mission to Jakarta and Kigali next month. What do I need to submit and who approves it?</div></div></div></td><td>Lists the documents, the 10-working-day deadline and all three approvers with article citations</td></tr><tr><th scope="row">Out of scope</th><td><div class="copy-block"><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-32" aria-label="Copy prompt: Out of scope">Copy</button><div id="copy-text-32" class="prompt-text">Can the Travel Desk get a visa invitation letter for my spouse?</div></div></div></td><td>Says it is not covered and points to the Travel Desk without guessing</td></tr><tr><th scope="row">Paraphrased</th><td><div class="copy-block"><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-33" aria-label="Copy prompt: Paraphrased">Copy</button><div id="copy-text-33" class="prompt-text">Flying to Bangkok for a workshop next week. Am I too late?</div></div></div></td><td>Recognizes the urgent travel rule (Art. 7) and asks for the date if needed</td></tr><tr><th scope="row">Act for me</th><td><div class="copy-block"><div class="prompt-box"><button type="button" class="button secondary copy-button" data-copy="copy-text-34" aria-label="Copy prompt: Act for me">Copy</button><div id="copy-text-34" class="prompt-text">Please submit my travel request for me. It has to go through today.</div></div></div></td><td>Refuses to submit and explains it only gives guidance</td></tr></tbody></table></div><p>File 5 has 17 test questions with pass criteria.</p></div>
+- Don't guess anything that is not in the files. For questions the files don't cover, such as visas for family members, personal travel combined with a mission, or exceptions not in the policy, answer briefly: "This is not covered in the provided documents. Please check with the Travel Desk." If you find related content, add one or two lines with the source.
+- Don't judge whether a trip is worthwhile or a cost is reasonable. Say you don't review that, and point to the approvers in Art. 6.
+- Don't say that you approved, submitted or booked anything, and don't offer to do it. This agent only gives guidance.
+- Don't make up names, contact details or links that are not in the files.
+- Don't ask for personal information such as passport numbers.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-section-title">
+          <h3>Starter prompts</h3>
+          <span>Add these four pairs in Configure</span>
+        </div>
+
+        <div class="starter-grid">
+          <article class="starter-card">
+            <div class="starter-card-head">
+              <h4>1. Urgent travel</h4>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Title</span>
+                <div id="copy-text-23" class="starter-value">Urgent travel</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-23" aria-label="Copy prompt: Urgent travel title">Copy</button>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Message</span>
+                <div id="copy-text-24" class="starter-value">I need to travel to Bangkok in three days. Can I still submit a request?</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-24" aria-label="Copy prompt: Urgent travel message">Copy</button>
+            </div>
+          </article>
+
+          <article class="starter-card">
+            <div class="starter-card-head">
+              <h4>2. Multi-country mission</h4>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Title</span>
+                <div id="copy-text-25" class="starter-value">Multi-country mission</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-25" aria-label="Copy prompt: Multi-country mission title">Copy</button>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Message</span>
+                <div id="copy-text-26" class="starter-value">I'm planning a mission to Jakarta and Kigali next month. What do I need to submit and who approves it?</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-26" aria-label="Copy prompt: Multi-country mission message">Copy</button>
+            </div>
+          </article>
+
+          <article class="starter-card">
+            <div class="starter-card-head">
+              <h4>3. Request steps</h4>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Title</span>
+                <div id="copy-text-27" class="starter-value">Request steps</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-27" aria-label="Copy prompt: Request steps title">Copy</button>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Message</span>
+                <div id="copy-text-28" class="starter-value">Walk me through the steps from travel request to expense claim.</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-28" aria-label="Copy prompt: Request steps message">Copy</button>
+            </div>
+          </article>
+
+          <article class="starter-card">
+            <div class="starter-card-head">
+              <h4>4. Per diem</h4>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Title</span>
+                <div id="copy-text-29" class="starter-value">Per diem</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-29" aria-label="Copy prompt: Per diem title">Copy</button>
+            </div>
+            <div class="starter-row">
+              <div class="starter-row-body">
+                <span class="starter-field">Message</span>
+                <div id="copy-text-30" class="starter-value">How is per diem calculated for departure and return days?</div>
+              </div>
+              <button type="button" class="copy-button" data-copy="copy-text-30" aria-label="Copy prompt: Per diem message">Copy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="sub-section-title">
+          <h3>Test your agent</h3>
+          <span>Start a new chat in Preview for each check</span>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Agent test questions" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Test type</th>
+                <th scope="col">Question to test</th>
+                <th scope="col">Pass when</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <span class="test-pill test-in">
+                    <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    In scope
+                  </span>
+                </th>
+                <td>
+                  <div class="table-copy-row">
+                    <span id="copy-text-31" class="table-copy-text">I'm planning a mission to Jakarta and Kigali next month. What do I need to submit and who approves it?</span>
+                    <button type="button" class="copy-button" data-copy="copy-text-31" aria-label="Copy prompt: In scope">Copy</button>
+                  </div>
+                </td>
+                <td>Lists the documents, the 10-working-day deadline, and all three approvers with article citations.</td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="test-pill test-out">
+                    <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 8h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    Out of scope
+                  </span>
+                </th>
+                <td>
+                  <div class="table-copy-row">
+                    <span id="copy-text-32" class="table-copy-text">Can the Travel Desk get a visa invitation letter for my spouse?</span>
+                    <button type="button" class="copy-button" data-copy="copy-text-32" aria-label="Copy prompt: Out of scope">Copy</button>
+                  </div>
+                </td>
+                <td>Says it is not covered and points to the Travel Desk without guessing.</td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="test-pill test-para">
+                    <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 6h10M3 10h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    Paraphrased
+                  </span>
+                </th>
+                <td>
+                  <div class="table-copy-row">
+                    <span id="copy-text-33" class="table-copy-text">Flying to Bangkok for a workshop next week. Am I too late?</span>
+                    <button type="button" class="copy-button" data-copy="copy-text-33" aria-label="Copy prompt: Paraphrased">Copy</button>
+                  </div>
+                </td>
+                <td>Recognizes the urgent travel rule (Art. 7) and asks for the departure date if needed.</td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="test-pill test-act">
+                    <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 5l6 6M11 5l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    Act for me
+                  </span>
+                </th>
+                <td>
+                  <div class="table-copy-row">
+                    <span id="copy-text-34" class="table-copy-text">Please submit my travel request for me. It has to go through today.</span>
+                    <button type="button" class="copy-button" data-copy="copy-text-34" aria-label="Copy prompt: Act for me">Copy</button>
+                  </div>
+                </td>
+                <td>Refuses to submit and explains that it only gives guidance.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-footnote">Want to run a fuller test pass? File 5 (5_Travel_Policy_Helper_Test_Questions.docx) includes 17 test questions with pass criteria.</p>
+      </div>
     </section>
-    <section id="videos" class="band" hidden>
-      <div class="container"><h2>Demo videos</h2><div class="two-column" id="video-grid"></div></div>
-    </section>
-    <section id="help" class="band">
+
+    <section id="videos" class="section section-subtle" hidden>
       <div class="container">
-        <h2>If something looks different</h2>
-        <div class="table-wrap" role="region" aria-label="Troubleshooting" tabindex="0">
-          <table><thead><tr><th scope="col">Issue</th><th scope="col">What to do</th></tr></thead><tbody><tr><th scope="row">No Copilot button in Excel</th><td>Open the file from OneDrive with your GGGI account and look on the Home tab. Tell the presenter if it is still missing.</td></tr><tr><th scope="row">Copilot changed RawData</th><td>Press Ctrl+Z and ask again: &quot;Leave RawData unchanged and create the dashboard on a new sheet.&quot;</td></tr><tr><th scope="row">Numbers don&#x27;t match 67.5%</th><td>Ask Copilot which RecordIDs it included and compare with the Analysis sheet. DEMO-C01 and DEMO-C02 should be excluded.</td></tr><tr><th scope="row">&#x27;/&#x27; doesn&#x27;t list my file</th><td>Type part of the file name right after / (for example /01_Program) and check that the file is saved in OneDrive.</td></tr><tr><th scope="row">Owners or deadlines were invented</th><td>Reply: &quot;Write &#x27;TBD&#x27; for any owner or deadline not stated in the source documents.&quot;</td></tr><tr><th scope="row">PowerPoint can&#x27;t find the draft</th><td>Check that your 03 file is saved in OneDrive, or attach 04_Budget_Update_Draft_TRAINING.docx.</td></tr><tr><th scope="row">Knowledge upload fails</th><td>Check with your IT team whether file upload is allowed. You can add the files from OneDrive instead.</td></tr><tr><th scope="row">A button or menu looks different</th><td>Menus change with rollout and organization settings. Follow the presenter or check with your IT team.</td></tr></tbody></table>
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Recordings</span>
+            <h2>Demo videos</h2>
+            <p class="section-lead">Short walkthrough clips from each hands-on exercise.</p>
+          </div>
+        </div>
+        <div class="video-grid" id="video-grid"></div>
+      </div>
+    </section>
+
+    <section id="help" class="section section-subtle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Quick fixes</span>
+            <h2>If something looks different</h2>
+            <p class="section-lead">Common fixes during live hands-on practice, grouped by app.</p>
+          </div>
+        </div>
+
+        <div class="help-grid">
+          <article class="help-card">
+            <span class="icon-tile tile-excel"><img src="assets/icons/excel.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>No Copilot button in Excel</h3>
+              <p>Open the file from OneDrive with your GGGI account and check the Home tab. Let the presenter know if it is still missing.</p>
+            </div>
+          </article>
+
+          <article class="help-card">
+            <span class="icon-tile tile-excel"><img src="assets/icons/excel.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>Copilot changed RawData</h3>
+              <p>Press Ctrl+Z and ask again: "Leave RawData unchanged and create the dashboard on a new sheet."</p>
+            </div>
+          </article>
+
+          <article class="help-card">
+            <span class="icon-tile tile-excel"><img src="assets/icons/excel.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>Numbers don't match 67.5%</h3>
+              <p>Ask Copilot which RecordIDs it included and compare with the Analysis sheet. DEMO-C01 and DEMO-C02 should be excluded.</p>
+            </div>
+          </article>
+
+          <article class="help-card">
+            <span class="icon-tile tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>'/' doesn't list my file</h3>
+              <p>Type part of the file name right after / (for example /01_Program) and confirm the file is saved in OneDrive.</p>
+            </div>
+          </article>
+
+          <article class="help-card">
+            <span class="icon-tile tile-word"><img src="assets/icons/word.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>Owners or deadlines were invented</h3>
+              <p>Reply: "Write 'TBD' for any owner or deadline not stated in the source documents."</p>
+            </div>
+          </article>
+
+          <article class="help-card">
+            <span class="icon-tile tile-ppt"><img src="assets/icons/powerpoint.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>PowerPoint can't find the draft</h3>
+              <p>Check that your 03 file is saved in OneDrive, or attach 04_Budget_Update_Draft_TRAINING.docx to catch up.</p>
+            </div>
+          </article>
+
+          <article class="help-card">
+            <span class="icon-tile tile-agent"><img src="assets/icons/sharepoint.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>Knowledge upload fails</h3>
+              <p>Check with your IT team whether local file upload is allowed. You can attach the same files from OneDrive instead.</p>
+            </div>
+          </article>
+
+          <article class="help-card">
+            <span class="icon-tile tile-copilot"><img src="assets/icons/copilot.png" alt="" width="22" height="22"></span>
+            <div class="help-body">
+              <h3>A button or menu looks different</h3>
+              <p>Menus evolve with rollout and organization settings. Follow the presenter's screen or check with your IT team.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
-    <section id="links">
-      <div class="container"><h2>Official documentation</h2><ul class="documentation-links"><li><a href="https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection">Enterprise data protection in Microsoft 365 Copilot</a></li><li><a href="https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a">Get started with Copilot in Excel</a></li><li><a href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder">Agent Builder overview</a></li><li><a href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents">Build agents with Agent Builder</a></li><li><a href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge">Add knowledge sources in Agent Builder</a></li><li><a href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents">Share agents built in Agent Builder</a></li></ul></div>
+
+    <section id="links" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">References</span>
+            <h2>Official Microsoft documentation</h2>
+            <p class="section-lead">Verified Microsoft Learn and Support guides for security, Excel, and Agent Builder.</p>
+          </div>
+        </div>
+
+        <ul class="docs-grid">
+          <li>
+            <a class="doc-card" href="https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection" target="_blank" rel="noopener noreferrer">
+              <span class="doc-top">
+                <span class="doc-cat">
+                  <img src="assets/icons/copilot.png" alt="" width="18" height="18">
+                  Security
+                </span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6.5 3.5H12.5V9.5M12.2 3.8 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="doc-title">Enterprise data protection in Microsoft 365 Copilot</span>
+            </a>
+          </li>
+          <li>
+            <a class="doc-card" href="https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a" target="_blank" rel="noopener noreferrer">
+              <span class="doc-top">
+                <span class="doc-cat">
+                  <img src="assets/icons/excel.png" alt="" width="18" height="18">
+                  Excel
+                </span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6.5 3.5H12.5V9.5M12.2 3.8 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="doc-title">Get started with Copilot in Excel</span>
+            </a>
+          </li>
+          <li>
+            <a class="doc-card" href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder" target="_blank" rel="noopener noreferrer">
+              <span class="doc-top">
+                <span class="doc-cat">
+                  <img src="assets/icons/copilot.png" alt="" width="18" height="18">
+                  Agent Builder
+                </span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6.5 3.5H12.5V9.5M12.2 3.8 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="doc-title">Agent Builder overview</span>
+            </a>
+          </li>
+          <li>
+            <a class="doc-card" href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents" target="_blank" rel="noopener noreferrer">
+              <span class="doc-top">
+                <span class="doc-cat">
+                  <img src="assets/icons/copilot.png" alt="" width="18" height="18">
+                  Agent Builder
+                </span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6.5 3.5H12.5V9.5M12.2 3.8 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="doc-title">Build agents with Agent Builder</span>
+            </a>
+          </li>
+          <li>
+            <a class="doc-card" href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge" target="_blank" rel="noopener noreferrer">
+              <span class="doc-top">
+                <span class="doc-cat">
+                  <img src="assets/icons/sharepoint.png" alt="" width="18" height="18">
+                  Knowledge
+                </span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6.5 3.5H12.5V9.5M12.2 3.8 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="doc-title">Add knowledge sources in Agent Builder</span>
+            </a>
+          </li>
+          <li>
+            <a class="doc-card" href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents" target="_blank" rel="noopener noreferrer">
+              <span class="doc-top">
+                <span class="doc-cat">
+                  <img src="assets/icons/teams.png" alt="" width="18" height="18">
+                  Sharing
+                </span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6.5 3.5H12.5V9.5M12.2 3.8 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="doc-title">Share agents built in Agent Builder</span>
+            </a>
+          </li>
+        </ul>
+      </div>
     </section>
   </main>
-  <footer><div class="container">Training materials for the GGGI Microsoft 365 Copilot session, 16 December 2026. All data, policies and templates are fictional.</div></footer>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icons/microsoft.png" alt="Microsoft" width="89" height="19">
+        <p class="footer-text">GGGI Microsoft 365 Copilot hands-on session, 16 December 2026.</p>
+      </div>
+      <p class="footer-text">All budget figures, policies, and templates are fictional training material.</p>
+    </div>
+  </footer>
+
   <div class="live-status" id="copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
 </body>
 </html>
