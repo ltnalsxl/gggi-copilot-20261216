@@ -422,30 +422,13 @@ p {
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  margin-bottom: 28px;
-}
-
-.presenter-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 14px;
-  padding-top: 20px;
-  border-top: 1px solid var(--border);
-  font-size: 14px;
-  color: var(--ink-secondary);
-}
-
-.presenter-row img {
-  height: 20px;
-  width: auto;
+  margin-bottom: 24px;
 }
 
 .hero-notice {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  margin-top: 16px;
   padding: 12px 14px;
   border-radius: var(--radius-md);
   background: var(--surface-subtle);
@@ -1586,17 +1569,6 @@ footer {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-}
-
-.footer-brand {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.footer-brand img {
-  height: 19px;
-  width: auto;
 }
 
 .footer-text {
