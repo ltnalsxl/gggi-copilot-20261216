@@ -1,0 +1,42 @@
+[
+  {
+    "file": "videos/chat-sort-notes.mp4",
+    "title": "Copilot Chat: sort notes into fact, assumption and unconfirmed",
+    "note": "02_Project_Update_Notes_TRAINING.docx attached"
+  },
+  {
+    "file": "videos/outlook-summary-reply.mp4",
+    "title": "Outlook: summarize a thread and draft a reply",
+    "note": "The draft is not sent"
+  },
+  {
+    "file": "videos/excel-dashboard.mp4",
+    "title": "Excel: build a program budget dashboard",
+    "note": "Allow editing, new Dashboard sheet"
+  },
+  {
+    "file": "videos/word-budget-update.mp4",
+    "title": "Word: fill in the budget update template",
+    "note": "Files 01 and 02 attached with /"
+  },
+  {
+    "file": "videos/powerpoint-donor-briefing.mp4",
+    "title": "PowerPoint: 5-slide donor briefing",
+    "note": "From the Word draft"
+  },
+  {
+    "file": "videos/powerpoint-prepare-questions.mp4",
+    "title": "PowerPoint: prepare for donor questions",
+    "note": "Choose plugins, Prepare for questions"
+  },
+  {
+    "file": "videos/agent-builder-travel-policy-helper.mp4",
+    "title": "Agent Builder: build and test Travel Policy Helper",
+    "note": "Three training files as knowledge"
+  },
+  {
+    "file": "videos/cowork-donor-pack.mp4",
+    "title": "Copilot Cowork: donor briefing pack in one request",
+    "note": "Word update, 5 slides and an email draft"
+  }
+]
