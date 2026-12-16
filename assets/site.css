@@ -27,6 +27,8 @@
   --app-ppt-tint: #fdf1ed;
   --app-agent: #2b3a9e;
   --app-agent-tint: #eef0fa;
+  --app-researcher: #0f5f7a;
+  --app-researcher-tint: #edf7fa;
 
   --success: #107c41;
   --success-soft: #ebf7f0;
@@ -558,6 +560,7 @@ p {
 .tile-ppt { background: var(--app-ppt-tint); border-color: #f6d5cb; }
 .tile-outlook { background: var(--app-outlook-tint); border-color: #d6e7f8; }
 .tile-agent { background: var(--app-agent-tint); border-color: #d5daf3; }
+.tile-researcher { background: var(--app-researcher-tint); border-color: #c8e6ef; }
 
 .journey-body {
   flex: 1;
@@ -938,6 +941,7 @@ p {
 .pill-excel { background: var(--app-excel-tint); color: var(--app-excel); }
 .pill-word { background: var(--app-word-tint); color: var(--app-word); }
 .pill-ppt { background: var(--app-ppt-tint); color: var(--app-ppt); }
+.pill-researcher { background: var(--app-researcher-tint); color: var(--app-researcher); }
 
 .prompt-stack {
   display: grid;
